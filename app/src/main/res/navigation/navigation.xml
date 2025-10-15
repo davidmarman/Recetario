@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/filtrosFragment">
+
+    <fragment
+        android:id="@+id/filtrosFragment"
+        android:name="com.example.recetariodavid.FiltrosFragment"
+        android:label="fragment_filtros"
+        tools:layout="@layout/fragment_filtros" >
+        <action
+            android:id="@+id/action_filtrosFragment_to_recetasFragment"
+            app:destination="@id/recetasFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/recetasFragment"
+        android:name="com.example.recetariodavid.RecetasFragment"
+        android:label="fragment_recetas"
+        tools:layout="@layout/fragment_recetas" />
+</navigation>
